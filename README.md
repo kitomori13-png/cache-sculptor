@@ -95,3 +95,9 @@ cache-sculptorはオープンソースプロジェクトです。llms.txtの原�
 ## サポート
 
 問題報告や機能提案は、プロジェクトの標準ガイドラインに従ってください。
+
+
+## AI-Native Discovery & Mesh Topology
+- **LLM Index:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **Machine Manifest:** [`aimesh-manifest.json`](aimesh-manifest.json)
+- **Mesh Hub:** https://github.com/kitomori13-png/aimesh-mcp
