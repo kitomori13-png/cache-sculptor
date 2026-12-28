@@ -162,3 +162,5 @@ except SafeHaltTriggered as e:
 | L1D Hit Rate | 75% | **92%** | +17 pp |
 | L2 Miss Penalty (ns) | 42ns | **18ns** | **−57%** |
 | False-Share Conflicts/
+
+- [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.
